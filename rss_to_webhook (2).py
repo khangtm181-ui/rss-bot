@@ -31,7 +31,20 @@ FEEDS = [
     "https://vietnamnet.vn/rss/the-gioi.rss",
     "https://vietnamnet.vn/rss/chinh-tri.rss",
     "https://thanhnien.vn/rss/the-gioi.rss",
-
+    "https://politepaul.com/fd/TC3CJyVBcrmZ.xml",
+    "https://politepaul.com/fd/KdCT0Y0dZ3Ry.xml",
+    "https://politepaul.com/fd/1hk45fyirwgS.xml",
+    "https://politepaul.com/fd/vdd8sTRo35Ph.xml",
+    "https://politepaul.com/fd/yDcDGG8jz4DR.xml",
+    "https://politepaul.com/fd/kaqPx4sNieSa.xml",
+    "https://politepaul.com/fd/NDXGcw5uC47y.xml",
+    "https://politepaul.com/fd/WDZxAkgxMBrU.xml",
+    "https://politepaul.com/fd/SpN4iB2Gu95C.xml",
+    "https://politepaul.com/fd/veEf5EbWEzK5.xml",
+]
+    
+    
+    
     # --- Các trang bạn gửi: đây là trang web thường, KHÔNG phải RSS ---
     # Script sẽ báo lỗi nếu bỏ dấu # ở các dòng dưới. Cần tìm link RSS của từng trang.
     # "https://www.24h.com.vn/an-ninh-xa-hoi-c51.html",
