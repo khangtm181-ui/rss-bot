@@ -28,7 +28,7 @@ jobs:
       - name: Chạy script
         env:
           WEBHOOK_URL: ${{ secrets.WEBHOOK_URL }}
-        run: python rss_github.py
+        run: python "rss_to_webhook (2).py"--interval 0
 
       - name: Lưu danh sách bài đã gửi
         run: |
