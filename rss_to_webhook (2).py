@@ -41,6 +41,8 @@ FEEDS = [
     "https://politepaul.com/fd/WDZxAkgxMBrU.xml",
     "https://politepaul.com/fd/SpN4iB2Gu95C.xml",
     "https://politepaul.com/fd/veEf5EbWEzK5.xml",
+    "https://rss.app/feeds/8JiSxWVWzh9tUyIw.xml",
+    "https://rss.app/feeds/AtG67D6SGZmJXhQZ.xml",
 ]
     
     
