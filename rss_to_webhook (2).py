@@ -125,7 +125,13 @@ def run_once(feeds, webhook, fmt, state_path, send_existing):
     sent = 0
 
     for url in feeds:
-        parsed = feedparser.parse(url)
+        try:
+            resp = requests.get(url, timeout=20, headers={"User-Agent": "Mozilla/5.0"})
+            parsed = feedparser.parse(resp.content)
+        except requests.RequestException as e:
+            print(f"[lỗi] {url}: {e}", file=sys.stderr)
+            continue
+            
         if parsed.bozo and not parsed.entries:
             print(f"[lỗi] không đọc được feed: {url}", file=sys.stderr)
             continue
