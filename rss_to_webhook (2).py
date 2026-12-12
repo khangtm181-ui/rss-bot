@@ -55,7 +55,7 @@ FEEDS = [
     # "https://www.24h.com.vn/cang-thang-my-iran-c415e5838.html",
     # "https://www.voatiengviet.com/author/reuters/iikmt",
 
-WEBHOOK_URL = "https://discord.com/api/webhooks/1580244034688131102/L8rubbNgVKvQ-c-_B5sJMSwq8vVHRaDu3YmmdSqAQPHiV0EBwrfu7v_2RLlbqSresONf"
+WEBHOOK_URL = "https://discord.com/api/webhooks/1581203323380568175/vGdW7AR41wlk37zzSZ_vWr76NgloR6g84FVIQA2ksCXQZK-ZHI1d8B0TGo4ycP-6HLI8"
 FORMAT = "discord"  # generic | discord | slack
 INTERVAL = 300      # kiểm tra lại mỗi 300 giây (0 = chạy 1 lần rồi dừng)
 # ========================================================
